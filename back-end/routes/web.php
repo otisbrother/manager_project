@@ -15,3 +15,4 @@ Route::get('/reset-password/{token}', function (string $token) {
         'email' => request('email')
     ]);
 })->name('password.reset');
+

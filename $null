@@ -1,0 +1,5 @@
+invalid argument "{{.Name}} -> {{range .NetworkSettings.Ports}}{{.}}{{end}}" for "-f, --filter" flag: bad format of filter (expected name=value)
+
+Usage:  docker ps [OPTIONS]
+
+Run 'docker ps --help' for more information
